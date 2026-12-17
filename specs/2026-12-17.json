@@ -1,0 +1,54 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Duel de consoles #1",
+   "title": "La plus\npuissante ?",
+   "accent_last": true,
+   "items": ["PS5", "Xbox Series X", "PS5 Pro"],
+   "duration": 3.0,
+   "voice": "PS5, Xbox Série X ou PS5 Pro : laquelle est la plus puissante ?",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261217_160009_0d4c0a2e-68dc-403e-b71b-4cfa2d9d4be0.mp3"
+  },
+  {
+   "kicker": "N°3 · puissance graphique",
+   "big": "10,3 TF",
+   "title": "PS5",
+   "accent_last": true,
+   "body": "téraflops · chiffre Sony",
+   "duration": 3.0,
+   "voice": "Numéro trois : la PS5. Dix virgule trois téraflops.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261217_160009_250a8987-f075-4152-b283-547baddba85d.mp3"
+  },
+  {
+   "kicker": "N°2 · puissance graphique",
+   "big": "12 TF",
+   "title": "Xbox\nSeries X",
+   "accent_last": true,
+   "body": "téraflops · puissance GPU",
+   "duration": 3.0,
+   "voice": "Numéro deux : la Xbox Série X. Douze téraflops.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261217_160009_38fb285b-9b29-4dee-8303-9b74e368aaa6.mp3"
+  },
+  {
+   "kicker": "N°1 · puissance graphique",
+   "big": "16,7 TF",
+   "title": "PS5 Pro",
+   "accent_last": true,
+   "body": "+60 % vs PS5",
+   "duration": 3.5,
+   "voice": "Et numéro un : la PS5 Pro ! Seize virgule sept téraflops, plus de soixante pour cent de plus que la PS5 !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261217_160009_0ea1b172-e4d2-462d-98e8-b8972716e0c0.mp3"
+  },
+  {
+   "kicker": "Ton choix ?",
+   "title": "PS5 Pro ou\nXbox Series X ?",
+   "accent_last": true,
+   "body": "Réponds en 1 mot en commentaire",
+   "duration": 3.0,
+   "voice": "Et toi, tu prends laquelle ? Réponds en un mot en commentaire !"
+  }
+ ],
+ "cta": true,
+ "cta_voice": "Envoie ça à ton pote fan de PS5 ! Nexis Gaming, à Kolwezi."
+}
