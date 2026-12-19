@@ -1,0 +1,46 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Vrai ou faux · GTA 6 #2",
+   "title": "Vrai ou faux\nGTA 6 ?",
+   "accent_last": true,
+   "body": "1 mois après la sortie · 3 questions",
+   "duration": 3.0,
+   "voice": "Vrai ou faux GTA 6, un mois après la sortie ! Trois questions, sois rapide !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261219_071326_eae4cdea-cc3b-4aac-881e-6632c45d0424.mp3",
+   "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261219_071322_47d4df53-2c3f-4775-afeb-dea25c7c69a3.mp4"
+  },
+  {
+   "kicker": "Question 1",
+   "title": "GTA 6 se passe\nà Los Santos ?",
+   "accent_last": true,
+   "body": "FAUX ! Vice City, État de Leonida",
+   "duration": 3.0,
+   "voice": "Un : GTA 6 se passe à Los Santos. Faux ! C'est Vice City, dans l'État de Leonida.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261121_070954_d35d3113-c831-4737-b154-182feef67a74.mp3"
+  },
+  {
+   "kicker": "Question 2",
+   "title": "GTA 6 a déjà\nson mode en ligne ?",
+   "accent_last": true,
+   "body": "FAUX ! Pas encore de mode en ligne",
+   "duration": 3.0,
+   "voice": "Deux : GTA 6 a déjà son mode en ligne. Faux ! Pas encore de mode en ligne.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261219_071325_4b652de7-9478-4787-a9b7-54156013d266.mp3"
+  },
+  {
+   "kicker": "Question 3 · plus de",
+   "big": "30 M",
+   "title": "de jeux vendus\navant la sortie ?",
+   "accent_last": true,
+   "body": "Vrai ou faux ? Réponds en 1 mot",
+   "duration": 3.0,
+   "voice": "Trois : GTA 6 a vendu plus de trente millions de jeux avant même sa sortie. Vrai ou faux ? Réponds en commentaire !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261219_071323_43869412-4671-46bc-992e-c165a52710d8.mp3"
+  }
+ ],
+ "cta": true,
+ "cta_voice": "Envoie ça à ton pote fan de GTA 6 ! Nexis Gaming, à Kolwezi.",
+ "cta_voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261121_071001_7504fb35-ffa9-4a2f-b30e-42667ef7dd43.mp3"
+}
