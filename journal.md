@@ -28,6 +28,7 @@
 | 2026-12-18 (contrôle) | Jour sans publication. PROBLÈMES : 1) vidéo du 17 déc. « Duel de consoles #1 » (spec poussé à 16 h 01 UTC = 18 h 01 Kolwezi, vidéo montée, videos/2026-12-17.mp4) JAMAIS programmée : aucune publication Metricool du 15 au 17 déc., journal non mis à jour ; aucune spec ni vidéo du bot entre le 23 nov. et le 15 déc. 2) Promo Noël du propriétaire (18 déc. 8 h Madrid) : Instagram (Instagram reconnecté), Facebook et TikTok PUBLIÉS, YouTube en ERREUR (« Quota exceeded … Video Uploads per day »). 3) Solde Higgsfield 184,30 (Pro) : seules dépenses depuis le 22 nov. = 1,20 de voix le 17 déc. ; aucun renouvellement des 600 crédits le 3 déc. constaté. Rien créé, propriétaire notifié | — | — | Contrôle |
 | 2026-12-18 18 h (demande du propriétaire) | Nostalgie « La saga GTA » : GTA Vice City (vidéo du propriétaire, release gta-vicecity-nostalgie, 9 min 39 s, 1280x720, voix Mark). Vignette créée par le bot (videos/2026-12-18-vicecity-vignette.jpg : « TU TE SOUVIENS ? », Tommy en chemise hawaïenne + rue néon au coucher du soleil, tirés de la vidéo). 0 crédit. Instagram en Reel 16:9 de 9 min 39 s : risque de refus ; vignette TikTok appliquée seulement si compte Business | 9 min 39 s | TikTok + YouTube (vidéo), Facebook (vidéo), Instagram Reel | Programmé (Metricool 474089390 TikTok/YouTube, 474089608 Facebook, 474089619 Instagram ; 18 déc. 18 h Kolwezi = 17 h Madrid) |
 | 2026-12-19 10 h 50 (prévu 10 h) | Quiz « Vrai ou faux GTA 6 #2 », un mois après la sortie — Q1 « GTA 6 se passe à Los Santos » : FAUX, Vice City / Leonida (voix du 21 nov. réutilisée) ; Q2 « GTA 6 a déjà son mode en ligne » : FAUX, toujours pas de mode en ligne (VGTimes, 19 déc. : « GTA 6 still has no online mode » ; aucune annonce GTA Online dans l'actu du 8 au 19 déc.) ; Q3 cachée « plus de 30 millions de jeux vendus avant la sortie » : VRAI, 32,5 millions avant le 19 nov. selon Take-Two (IBTimes AU, 21 nov., communiqué SEC du 20 nov.). Chiffre de 58,5 M (GameDiscoverCo) non retenu : estimation non confirmée. Vérifié le 19 déc. Question PC prévue (« aucune date PC », Nexus Mods via VGTimes 17 déc.) abandonnée : voix refusée. Niveau K1 au lieu des 3 clips du prompt : solde 184,30, **aucun renouvellement des 600 crédits le 3 déc.** et Higgsfield signale une **« grace period »** (abonnement probablement impayé) avec limite journalière ; B = (184,30 − 30) / 8 vidéos restantes jusqu'au 2 janv. = 19,3. 1 clip Kling 3.0 4K (accroche), 0 refait (contrôle visuel OK) ; voix ElevenLabs « Andre » : 3 pistes générées, 2 refusées (limite journalière de la grace period, puis 3 jobs simultanés max), remplacées par 2 voix du 21 nov. (Q1 et fin, texte identique). 2 rendus GitHub (1er : « 30 M » sur 2 lignes et texte qui touchait la barre de progression → « 30M ») ; montage 33,7 s accéléré ×1,06 en local (31,8 s, 4K 7,1 Mbit/s + copie 1080). Crédits dépensés 31,05 (184,30 → 153,25). Instagram reconnecté : Reel programmé à part avec la copie 1080. Retard 50 min (rendu 2 × 28 min) | 31,8 s | TikTok, YouTube Short, Instagram Reel | Programmé (Metricool 475611971 TikTok/YouTube, 475612003 Instagram ; 19 déc. 10 h 50 Kolwezi = 9 h 50 Madrid, média du commit 13580c2) |
+| 2026-12-20 (contrôle) | Jour sans publication (bilan du dimanche). Vidéo du 19 déc. : TikTok (7720934803733859605), YouTube (TnhlwgjSxbE) et Instagram Reel (DhH8GGiB_zR) PUBLIÉS (Metricool 475611971 et 475612003). Solde Higgsfield 153,25 (Pro) — conforme au journal, aucune dépense depuis le 19 déc. Rien créé | — | — | Contrôle |
 
 ## Bilan hebdomadaire — semaine du 1er au 8 novembre 2026 (dimanche 8 nov.)
 
@@ -110,3 +111,34 @@ Sujets de la semaine du 23 au 29 nov. + 1er déc. (tendance : GTA 6 sorti le 19 
 - 29 nov. (dim., 10 h) : Astuces — 3 réglages à changer tout de suite dans GTA 6 (vérifiés sur sources le jour même). K1.
 - 1er déc. (mar., 18 h) : Doc Manette #2 / réparation PS5 (port HDMI ou surchauffe pendant GTA 6), dernière vidéo du cycle. K1 (voir budget).
 
+
+## Bilan hebdomadaire — semaine du 14 au 20 décembre 2026 (dimanche 20 déc.)
+
+Aucun bilan entre le 22 nov. et le 20 déc. (tâche à l'arrêt, aucune vidéo du bot du 23 nov. au 16 déc.).
+Statistiques TikTok @nexisgs (Metricool, relevées le 20 déc. ~7 h 15 UTC ; rétention, temps moyen et « Pour toi » non fournis ;
+le quiz du 19 déc. n'apparaît pas encore dans les statistiques) :
+
+| Date | Vidéo | Durée | Vues | J'aime | Comm. | Partages | Nom connu | Format |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 nov. | Vrai ou faux GTA 6 (quiz, bot) | 31 s | 424 | 21 | 0 | 1 | oui (GTA 6) | quiz |
+| 22 nov. | GTA San Andreas : Grove Street (propriétaire) | 9 min 18 s | 150 | 24 | 1 | 0 | oui (GTA) | nostalgie |
+| 18 déc. | Promo Noël installation de jeux (propriétaire, photo) | — | 171 | 5 | 2 | 0 | oui (PS5) | promo |
+| 18 déc. | GTA Vice City nostalgie (propriétaire) | 9 min 38 s | 136 | 18 | 0 | 0 | oui (GTA) | nostalgie |
+| 19 déc. | Vrai ou faux GTA 6 #2 (quiz, bot) | 32 s | — | — | — | — | oui | quiz |
+
+- Le quiz court GTA 6 du 21 nov. reste la meilleure vidéo du mois (424 vues, 1er partage obtenu) : le format court (≤ 32 s) avec nom connu fait ≈ 3 fois plus de vues que les longues vidéos nostalgie (136 à 150 vues), qui ont en revanche un meilleur taux de j'aime (13 à 16 %).
+- Commentaires : toujours faibles (0 à 2). Le quiz du 21 nov. n'a fait commenter personne : garder la question en 1 mot mais la poser aussi à voix haute dans la dernière scène.
+- Ponctualité : le 19 déc. est parti avec 50 min de retard (2 rendus de 28 min). La vidéo « Duel de consoles #1 » du 17 déc. (videos/2026-12-17.mp4) n'a jamais été programmée.
+- Instagram : reconnecté à Metricool (Reel du 19 déc. publié). YouTube : erreur de quota le 18 déc. (promo du propriétaire), rien depuis.
+- Crédits cette semaine : 32,25 dépensés (1,20 de voix le 17 déc., 31,05 le 19 déc.) ; solde 153,25. **Toujours aucun renouvellement des 600 crédits depuis le 3 déc.** (Higgsfield signalait une « grace period » le 19 déc.).
+- Budget (règle 2) : V = 7 vidéos restantes jusqu'au 2 janv. (21, 23, 25, 27, 29, 31 déc., 2 janv.) ; B = (153,25 − 30) / 7 = 17,6 < 32 → **K0 (sans clip IA)** tant que B < 32. Projection : K0 le 21, 23 et 25 déc. (≈ 2 chacun), puis B ≈ 38 → K1 le 27 et 29 déc., K0 le 31 déc. (B ≈ 25), dernière vidéo le 2 janv. au plus haut niveau permis par le reste (≈ K2). Le 19 déc. avait été fait en K1 alors que B = 19,3 : écart corrigé par cette projection.
+- Heures : 10 h et 18 h conservées.
+
+Sujets de la semaine du 21 au 27 déc. + 29 et 31 déc., 2 janv. (tendances vérifiées le 20 déc. : GTA 6 jeu de l'année aux Game Awards 2026, 7 catégories listées par VGC (8 annoncées) ; EA Sports FC 27 seulement nommé en sport/course (gagnant : Star Wars: Galactic Racer) ; GTA 6 n°1 des téléchargements PS5 de novembre en Amérique du Nord et en Europe devant EA Sports FC 27 et Call of Duty, sources : videogameschronicle.com, beebom.com / blog.playstation.com — à revérifier le jour même) :
+- 21 déc. (lun., 18 h) : Légendes du jeu #2 — de FIFA à EA Sports FC (prévu le 23 nov., jamais fait ; jeu de foot n°1 localement, GTA évité après Vice City et le quiz). #eafc #ps5 #kolwezi #gamingrdc #legendesdujeu. K0.
+- 23 déc. (mer., 18 h) : « GTA 6 jeu de l'année ! » — palmarès des Game Awards 2026 en 3 points (catégories vérifiées le jour même). K0.
+- 25 déc. (ven., 10 h, Noël) : Humour Kolwezi — « Noël en famille… et toi tu veux juste jouer à GTA 6 / EA FC » (manette squattée par les cousins, coupure). K0.
+- 27 déc. (dim., 10 h) : Astuces — 3 réglages à changer dans GTA 6 (sources du jour). K1.
+- 29 déc. (mar., 18 h) : Doc Manette #2 — PS5 qui surchauffe / port HDMI pendant les fêtes. K1.
+- 31 déc. (jeu., 18 h) : Consoles — reprendre la vidéo « Duel de consoles #1 » déjà montée le 17 déc. (0 crédit) après revérification des chiffres, sinon K0.
+- 2 janv. (sam., 10 h) : Quiz « Devine le jeu EA FC / GTA 6 » — dernière vidéo du cycle, niveau le plus élevé permis par le reste.
