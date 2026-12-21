@@ -1,0 +1,53 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Légendes du jeu #2",
+   "title": "FIFA a\ndisparu ?",
+   "accent_last": true,
+   "body": "Faux ! Il a juste changé de nom",
+   "duration": 3.0,
+   "voice": "FIFA a disparu ? Faux ! Il a juste changé de nom.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261221_071856_b6e13357-4338-4745-b9aa-237029bd34a9.mp3"
+  },
+  {
+   "kicker": "Le tout premier",
+   "big": "1993",
+   "title": "FIFA International\nSoccer",
+   "accent_last": true,
+   "body": "Décembre 1993 · sur Mega Drive",
+   "duration": 3.0,
+   "voice": "Tout commence en décembre 1993, sur Mega Drive.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261221_071856_c587bc42-b93f-4a03-850c-5eb9b4e57470.mp3"
+  },
+  {
+   "kicker": "Le jeu de sport n°1",
+   "big": "325",
+   "title": "millions de jeux\nvendus",
+   "accent_last": true,
+   "body": "dès 2021",
+   "duration": 3.0,
+   "voice": "325 millions de jeux vendus dès 2021 !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261221_071856_9a7da2d1-1194-4ccd-8006-980531d900d8.mp3"
+  },
+  {
+   "kicker": "2023",
+   "title": "FIFA devient\nEA Sports FC",
+   "accent_last": true,
+   "body": "Même jeu, nouveau nom",
+   "duration": 3.0,
+   "voice": "En 2023, FIFA devient EA Sports FC. Même jeu, nouveau nom !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261221_071907_92b9a702-3b83-4507-82f7-82848ed18f68.mp3"
+  },
+  {
+   "kicker": "Aujourd'hui · EA FC 27",
+   "title": "200 000\nvrais joueurs",
+   "accent_last": true,
+   "body": "Et toi, tu dis encore FIFA ?",
+   "duration": 3.2
+  }
+ ],
+ "cta": true,
+ "cta_voice": "Envoie ça à ton pote qui dit encore FIFA ! Nexis Gaming, à Kolwezi.",
+ "cta_voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261221_071908_f8189868-1d18-4229-b606-c5a1f4be547e.mp3"
+}
