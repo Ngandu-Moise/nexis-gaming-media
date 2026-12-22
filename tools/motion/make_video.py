@@ -10,11 +10,14 @@ Spec (moteur "motion") :
     {"kicker": "...", "big": "J-16", "title": "Ligne 1\\nLigne 2", "accent_last": true,
      "body": "...", "items": ["...", "..."], "cross": ["PS4"], "voice": "texte lu",
      "voice_url": "https://... .mp3 (voix ElevenLabs générée par Higgsfield, prioritaire sur Piper)",
-     "clip": "https://... .mp4 (clip IA vertical, optionnel)", "duration": 4}
+     "clip": "https://... .mp4 ou .jpg/.png (vraie image ou vidéo du sujet, ou clip IA)", "duration": 4}
   ],
   "cta": true, "cta_voice": "...", "cta_voice_url": "https://... .mp3"
 }
-Une scène avec "clip" affiche la vidéo en fond (texte en bas) ; sans "clip", fond animé Nexis.
+Une scène avec "clip" affiche la vidéo ou l'image en fond (texte en bas) ; sans "clip", fond animé Nexis
+(à éviter depuis le 22 déc. 2026 : chaque scène doit avoir une vraie image ou vidéo).
+Image (.jpg, .jpeg, .png, .webp) : zoom lent (effet Ken Burns). Image ou vidéo horizontale : posée au centre
+sur un fond flou de la même image, pour ne rien couper.
 --stills : génère seulement des PNG de contrôle (un par scène) sans vidéo.
 """
 import json, os, subprocess, sys, tempfile, urllib.request, wave
@@ -39,6 +42,19 @@ def probe(path):
     return float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]).strip())
 
 
+IMG_EXT = (".jpg", ".jpeg", ".png", ".webp")
+
+
+def is_image(src):
+    return src.lower().split("?")[0].endswith(IMG_EXT)
+
+
+def size(path):
+    w, h = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                "-of", "csv=p=0", path]).strip().split("\n")[0].split(",")[:2]
+    return int(w), int(h)
+
+
 def fetch(src, dst):
     if src.startswith("http"):
         req = urllib.request.Request(src, headers={"User-Agent": "nexis-render"})
@@ -46,9 +62,22 @@ def fetch(src, dst):
             f.write(r.read())
     else:
         dst = src if os.path.isabs(src) else os.path.join(os.getcwd(), src)
-    if probe(dst) <= 0:
+    if is_image(src):
+        if min(size(dst)) <= 0:
+            sys.exit("image illisible : " + src)
+    elif probe(dst) <= 0:
         sys.exit("fichier illisible : " + src)
     return dst
+
+
+def frame_filter(wide, zoom_d=None):
+    """Recadrage vertical 4K. wide : fond flou + média entier au centre. zoom_d : zoom lent sur d secondes."""
+    z = (f",scale=w='trunc({W}*(1+0.08*t/{zoom_d})/2)*2':h='trunc({H}*(1+0.08*t/{zoom_d})/2)*2':eval=frame:flags=lanczos,"
+         f"crop={W}:{H}") if zoom_d else ""
+    if not wide:
+        return f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}{z}"
+    return (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:2,"
+            f"eq=brightness=-0.15[bg];[b]scale={W}:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)*0.38{z}")
 
 
 def main(spec_path, out, stills=False):
@@ -86,12 +115,20 @@ def main(spec_path, out, stills=False):
     parts = []
     for i, (sc, x) in enumerate(zip(items, tl)):
         part, d = os.path.join(tmp, f"b{i}.mp4"), x["dur"]
-        if sc.get("clip"):
+        if sc.get("clip") and is_image(sc["clip"]):
+            ext = os.path.splitext(sc["clip"].lower().split("?")[0])[1]
+            src = fetch(sc["clip"], os.path.join(tmp, f"img{i}{ext}"))
+            w, h = size(src)
+            vf = frame_filter(w / h > 0.8, zoom_d=d) + f",fps={FPS},format=yuv420p"
+            run(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", src, "-an",
+                 "-filter_complex", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-r", str(FPS), part])
+        elif sc.get("clip"):
             src = fetch(sc["clip"], os.path.join(tmp, f"clip{i}.mp4"))
             k = min(1.35, max(1.0, d / probe(src)))
-            vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setpts={k:.3f}*PTS,"
+            w, h = size(src)
+            vf = (frame_filter(w / h > 0.8) + f",setpts={k:.3f}*PTS,"
                   f"tpad=stop_mode=clone:stop_duration={d},trim=duration={d},fps={FPS},format=yuv420p")
-            run(["ffmpeg", "-y", "-i", src, "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
+            run(["ffmpeg", "-y", "-i", src, "-an", "-filter_complex", vf, "-c:v", "libx264", "-preset", "veryfast",
                  "-crf", "10", "-r", str(FPS), part])  # intermédiaire quasi sans perte
         else:
             run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}:d={d}",

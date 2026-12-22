@@ -54,9 +54,8 @@ sorties, actu, tendances TikTok gaming (recherche web), plus nos meilleures vid�
   un autre jour pendant une semaine (le noter dans le bilan).
 - Noms : les jeux, consoles et marques (GTA 6, PS5, Xbox, EA Sports FC…) sont nommés librement
   dans les titres, la voix, la légende et les hashtags (demande du propriétaire, 7 nov. 2026).
-- Images de produits réels (pochettes, boîtes, consoles et manettes officielles avec leur logo) :
-  uniquement via les vidéos et photos filmées par Nexis Gaming dans `rushes/` (produits de la
-  boutique). Les clips IA, eux, ne recréent jamais un logo, une pochette, une affiche, un personnage
+- Images de produits et de jeux réels : voir « Vraies images, plus de motion design » (22 déc. 2026).
+  Les clips IA, eux, ne recréent jamais un logo, une pochette, une affiche, un personnage
   ou un jeu : joueurs fictifs, consoles noires génériques, écrans en lumière colorée.
 - Classements et comparatifs : chaque rang, note ou chiffre technique vient d'une source vérifiée
   le jour même (citée dans `journal.md`). Le titre du jeu ou le chiffre s'affiche en gros texte animé.
@@ -128,6 +127,32 @@ les vidéos nostalgie de plus de 9 min 136 à 150 vues (bilan du 20 déc.). Règ
 - Images de vrais jeux : uniquement les rushes de la boutique (`rushes/`) ou les vidéos du propriétaire ;
   jamais d'images de jeu générées par IA ni téléchargées.
 
+## Vraies images, plus de motion design (décision du propriétaire, 22 déc. 2026)
+
+Le propriétaire ne veut plus de scènes en motion design (fond animé seul) : **chaque scène montre une
+vraie image ou une vraie vidéo du sujet**. Il accepte le risque de réclamation de droits d'auteur sur
+TikTok, YouTube et Instagram pour les médias officiels.
+
+- **Ordre des sources** pour chaque scène (champ "clip" du spec, image .jpg/.png/.webp ou vidéo .mp4) :
+  1. Rushes de Nexis Gaming dans `rushes/` (captures de jeu, photos et vidéos de la boutique) : "clip": "rushes/fichier".
+  2. Médias officiels des éditeurs et constructeurs : images de presse, jaquettes, captures et vidéos
+     publiées par Rockstar, EA, Sony/PlayStation, Microsoft/Xbox, Activision, Konami, etc. (sites officiels,
+     newsroom, kits presse, pages produit du PlayStation Store/Xbox Store), avec l'URL directe du fichier.
+     Jamais de téléchargement depuis YouTube ou TikTok, jamais d'images de fans, de mèmes ni de sites pirates.
+     Pour une personne réelle (joueur pro, présentateur), aucune photo.
+  3. À défaut seulement : un clip IA Kling 3.0 en 4K si le budget le permet (accroche en priorité).
+- Le bac à sable ne télécharge pas ces sites : mettre l'URL dans le spec, GitHub Actions la télécharge
+  au montage. Vérifier l'URL avant (agent web-fetch : la page officielle doit montrer l'image).
+  Noter dans `journal.md` la source de chaque média.
+- Le montage gère les images (zoom lent) et les médias horizontaux (posés au centre sur un fond flou,
+  rien n'est coupé) ; les textes restent en bas. Pas plus de 4 à 5 s par image : varier les plans.
+- Ne pas mettre de musique ni de son d'origine des bandes-annonces (piste muette, voix Mark + musique libre).
+- Images de contrôle : refuser une image floue, pixelisée, avec filigrane d'un autre site, ou qui ne
+  montre pas le sujet annoncé.
+- Le fond animé seul n'est plus qu'un dernier recours pour ne pas rater une publication (source morte au
+  rendu) : le noter dans le journal et prévenir le propriétaire.
+- Niveaux de budget : K0 devient « vraies images + voix » (≈ 2 crédits) ; K1 à K3 ajoutent 1 à 3 clips IA.
+
 ## Règles de contenu
 
 - Vidéo verticale 4K 2160x3840 (copie 1080x1920 pour Instagram), 24 à 32 secondes, voix off française sur chaque scène.
@@ -136,9 +161,9 @@ les vidéos nostalgie de plus de 9 min 136 à 150 vues (bilan du 20 déc.). Règ
 - Prix et disponibilités : UNIQUEMENT ceux de `produits.md`. Liste vide ou produit absent
   = ne citer aucun prix ni stock. Ne jamais inventer de promotion, de prix ou de date.
 - Actualité : seulement des faits vérifiés par une recherche web le jour même.
-- Aucun logo, personnage, jeu ou visuel protégé généré par IA ni téléchargé sur le web ; les vrais
-  produits n'apparaissent que via les rushes de la boutique. Personnes fictives uniquement dans les
-  clips IA, aucune ressemblance avec une vraie personne.
+- Aucun logo, personnage, jeu ou visuel protégé généré par IA. Les vrais jeux et produits apparaissent
+  via les rushes de la boutique ou les médias officiels des éditeurs (section « Vraies images »).
+  Personnes fictives uniquement dans les clips IA, aucune ressemblance avec une vraie personne.
 - Ne pas répéter un sujet publié dans les 10 derniers jours (voir `journal.md`).
 
 ## Qualité 4K (décision du propriétaire, 16 nov. 2026)
@@ -152,8 +177,8 @@ les vidéos nostalgie de plus de 9 min 136 à 150 vues (bilan du 20 déc.). Règ
 - Le montage produit aussi `videos/AAAA-MM-JJ-1080.mp4` (1080x1920) pour Instagram, dont l'API
   Reels refuse plus de 1920 px de large. Tant qu'Instagram est déconnecté de Metricool, ne rien en faire ;
   une fois reconnecté, programmer Instagram dans une publication séparée avec ce fichier.
-- Moins de clips par vidéo (budget) : les scènes sans clip passent en motion design (fond animé),
-  le clip 4K va en priorité sur l'accroche (scène 1).
+- Moins de clips par vidéo (budget) : les scènes sans clip IA prennent une vraie image ou vidéo du sujet
+  (plus de motion design depuis le 22 déc.), le clip 4K va en priorité sur l'accroche (scène 1).
 
 ## Format d'une vidéo (moteur « motion »)
 
@@ -226,7 +251,7 @@ voix ElevenLabs ≈ 2 par vidéo. Depuis le 16 nov., seuls les niveaux 4K ci-des
 
 | Niveau | Contenu | Crédits |
 | --- | --- | --- |
-| K0 | motion design sans clip + voix | 2 |
+| K0 | vraies images (rushes / médias officiels) + voix, sans clip IA | 2 |
 | K1 | 1 clip 4K (accroche) + voix | 32 |
 | K2 | 2 clips 4K + voix | 62 |
 | K3 | 3 clips 4K + voix | 92 |
