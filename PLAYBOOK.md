@@ -115,6 +115,19 @@ seul le quiz fait commenter ; presque aucun partage. Règles qui en découlent :
 8. **Bilan du dimanche** : relever pour chaque vidéo vues, j'aime, commentaires et partages, puis comparer
    « nom connu / pas de nom connu » et « humour / info / quiz » pour confirmer ou corriger ces règles.
 
+## Format unique : les Shorts (décision du propriétaire, 22 déc. 2026)
+
+Sur nos réseaux, seules les vidéos courtes font des vues : le quiz GTA 6 de 31 s a fait 424 vues,
+les vidéos nostalgie de plus de 9 min 136 à 150 vues (bilan du 20 déc.). Règles :
+
+- **Toutes les vidéos du bot sont des Shorts** : verticales 9:16, **25 à 32 s**, publiées sur TikTok,
+  en YouTube Short et en Reel Instagram. Aucune vidéo longue.
+- Les sujets « nostalgie » (sagas GTA, FIFA, PES, Mortal Kombat…) se traitent aussi en Short de 32 s
+  au plus : un seul jeu ou une seule époque par vidéo, en série numérotée (« Légendes du jeu #3 »).
+  Une histoire trop longue se découpe en plusieurs épisodes publiés sur des jours différents.
+- Images de vrais jeux : uniquement les rushes de la boutique (`rushes/`) ou les vidéos du propriétaire ;
+  jamais d'images de jeu générées par IA ni téléchargées.
+
 ## Règles de contenu
 
 - Vidéo verticale 4K 2160x3840 (copie 1080x1920 pour Instagram), 24 à 32 secondes, voix off française sur chaque scène.
@@ -171,9 +184,11 @@ Voix : 1 ou 2 phrases courtes par scène ; "voice" garde le texte, "voice_url" l
   variant `elevenlabs`, voice_type `preset`, voice_id = VOIX ci-dessous, prompt = texte de la scène,
   use_unlim false. Puis jobs_wait ; chaque result_url va dans "voice_url" (fin : "cta_voice_url").
   Coût ≈ 0,45 crédit pour 130 caractères, soit ≈ 2 crédits par vidéo.
-- VOIX : `f1e8226e-2248-4d5f-b43c-0a79e9949dbf` (voix masculine « Andre »).
-  Voix féminine possible : `023ebf5e-1970-40d8-825c-a5ef6a1dd4ff` (« Ines »). Garder la même voix
-  partout, c'est la voix de la marque.
+- VOIX : `27c04473-84a9-4b60-a41f-c8e8458bd4f1` (voix masculine « Mark », celle des vidéos nostalgie ;
+  décision du propriétaire le 22 déc. 2026, à partir de la vidéo du 23 déc.). Ancienne voix : « Andre »
+  `f1e8226e-2248-4d5f-b43c-0a79e9949dbf` (ne plus réutiliser ses anciennes pistes, pour ne pas mélanger
+  deux voix dans une vidéo). Voix féminine possible : `023ebf5e-1970-40d8-825c-a5ef6a1dd4ff` (« Ines »).
+  Garder la même voix partout, c'est la voix de la marque.
 - Écrire les nombres, sigles et noms tels qu'ils se prononcent si besoin (« Xbox Série X et S »,
   « PS5 »). Ponctuation expressive (« ! », « ? ») : la voix suit l'intonation.
 - Si Higgsfield ne répond pas : laisser seulement "voice" (Piper, hors ligne) et le noter.
