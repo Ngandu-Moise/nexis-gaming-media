@@ -9,7 +9,7 @@
    "duration": 3.0,
    "voice": "Huit prix sur neuf, aux Game Awards à Los Angeles !",
    "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261223_071632_ebe22746-6c62-489a-a4a8-6f8469063e44.mp3",
-   "clip": "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840"
+   "clip": "rushes/gta6-rue.mp4"
   },
   {
    "kicker": "Ses 8 trophées",
@@ -19,7 +19,7 @@
    "duration": 3.0,
    "voice": "Meilleure histoire, meilleure musique, meilleure réalisation… et même le vote des joueurs !",
    "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261223_071632_1b71ca3c-14ad-40fd-8654-bb8be29a4652.mp3",
-   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg"
+   "clip": "rushes/gta6-voiture.mp4"
   },
   {
    "kicker": "Record",
@@ -38,14 +38,14 @@
    "duration": 3.0,
    "voice": "Mais il a raté un seul prix. Lequel ? Réponds en un mot en commentaire !",
    "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261223_071632_27dc8efd-dace-4b2d-a242-5de9f18c63b6.mp3",
-   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/3139bd312f0bfb208738dc2b752d17c3fb9d4ad50c2c25aa.jpg"
+   "clip": "rushes/gta6-autoroute.mp4"
   },
   {
    "kicker": "Envoie ça",
    "title": "à ton pote\nfan de GTA 6",
    "accent_last": true,
    "duration": 3.2,
-   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/efe905decdf3fee4483364656968be5a3de687e5c29dd03a.jpg"
+   "clip": "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840"
   }
  ],
  "cta": true,
