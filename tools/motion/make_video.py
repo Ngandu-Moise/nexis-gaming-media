@@ -84,6 +84,15 @@ def main(spec_path, out, stills=False):
     spec = json.load(open(spec_path))
     scenes = spec["scenes"]
     tmp = tempfile.mkdtemp(prefix="nexis-")
+    # source morte au rendu : la scène passe sur le fond animé au lieu de faire échouer tout le montage
+    for i, sc in enumerate(scenes):
+        if sc.get("clip", "").startswith("http"):
+            ext = os.path.splitext(sc["clip"].lower().split("?")[0])[1] if is_image(sc["clip"]) else ".mp4"
+            try:
+                sc["clip"] = fetch(sc["clip"], os.path.join(tmp, f"pre{i}{ext}")) and os.path.join(tmp, f"pre{i}{ext}")
+            except (SystemExit, Exception) as e:
+                print(f"AVERTISSEMENT scène {i + 1} : source inaccessible ({e}), fond animé", sc["clip"])
+                sc.pop("clip")
     items = scenes + ([{"_cta": True, "voice": spec.get("cta_voice", CTA_VOICE), "voice_url": spec.get("cta_voice_url"),
                         "duration": spec.get("cta_duration", 4.5)}] if spec.get("cta", True) else [])
     tl, voices, t = [], [], 0.0

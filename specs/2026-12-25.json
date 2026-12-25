@@ -1,0 +1,102 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Top 5 · notes Metacritic",
+   "title": "Le meilleur\nCall of Duty ?",
+   "accent_last": true,
+   "body": "Le n°1 va te surprendre",
+   "duration": 3.0,
+   "voice": "Le meilleur Call of Duty de tous les temps ? Le numéro un va te surprendre !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261225_071933_e9f20ce8-652a-46b2-8344-9f7935b9b63e.mp3",
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7940/library_hero.jpg"
+  },
+  {
+   "kicker": "n°5",
+   "big": "88",
+   "title": "Black Ops",
+   "accent_last": true,
+   "body": "2010 · en pleine guerre froide",
+   "duration": 3.0,
+   "voice": "Numéro cinq : Black Ops, en 2010. Quatre-vingt-huit sur cent, en pleine guerre froide !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261225_071933_a72e3cf6-6337-4f83-9f32-916383189f77.mp3",
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42700/library_hero.jpg"
+  },
+  {
+   "kicker": "n°5 · Black Ops",
+   "title": "Le mode\nZombies",
+   "accent_last": true,
+   "body": "Tu t'en souviens ?",
+   "duration": 3.0,
+   "voice": "Et son mode Zombies… tu t'en souviens ?",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261225_071933_8fdeb145-8900-4bd3-b215-4f69bbcb1939.mp3",
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42700/library_600x900.jpg"
+  },
+  {
+   "kicker": "n°4",
+   "big": "89",
+   "title": "Call of Duty 2",
+   "accent_last": true,
+   "body": "2005 · Seconde Guerre mondiale",
+   "duration": 4.0,
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/library_hero.jpg"
+  },
+  {
+   "kicker": "n°4 · Call of Duty 2",
+   "title": "Sorti avec\nla Xbox 360",
+   "accent_last": true,
+   "duration": 3.0,
+   "voice": "Il est sorti en même temps que la Xbox 360 !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261225_071946_a9608433-5683-4d89-be4c-be28d9239fb9.mp3",
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/library_600x900.jpg"
+  },
+  {
+   "kicker": "n°3",
+   "big": "91",
+   "title": "Call of Duty",
+   "accent_last": true,
+   "body": "2003 · le tout premier, sur PC",
+   "duration": 3.0,
+   "voice": "Numéro trois : le tout premier Call of Duty, en 2003, sur PC. Quatre-vingt-onze !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261225_071946_4d0a5ede-ec0b-49a0-b63d-4f6462e68096.mp3",
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620/library_hero.jpg"
+  },
+  {
+   "kicker": "n°2",
+   "big": "94",
+   "title": "Modern\nWarfare 2",
+   "accent_last": true,
+   "body": "2009",
+   "duration": 4.0,
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10180/library_hero.jpg"
+  },
+  {
+   "kicker": "Et le n°1…",
+   "title": "Même note,\n2 ans avant",
+   "accent_last": true,
+   "body": "94 lui aussi",
+   "duration": 3.5,
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10180/library_600x900.jpg"
+  },
+  {
+   "kicker": "n°1",
+   "big": "94",
+   "title": "Call of Duty 4\nModern Warfare",
+   "accent_last": true,
+   "body": "2007 · le 1er dans la guerre moderne",
+   "duration": 4.5,
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7940/library_600x900.jpg"
+  },
+  {
+   "kicker": "Et toi ?",
+   "title": "Ton n°1 ?\nÉcris-le !",
+   "accent_last": true,
+   "body": "en commentaire, et envoie ça à ton pote fan de Call of Duty",
+   "duration": 4.0,
+   "clip": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620/library_600x900.jpg"
+  }
+ ],
+ "cta": true,
+ "cta_voice": "",
+ "cta_duration": 4.5
+}
