@@ -1,0 +1,56 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Astuces GTA 6",
+   "title": "3 réglages\nà changer vite !",
+   "accent_last": true,
+   "body": "Sur PS5 et Xbox Series",
+   "duration": 3.0,
+   "voice": "Tu joues à GTA 6 ? Change ces trois réglages tout de suite !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071359_28a3bc18-0e42-4418-ba31-e23a2c6ba326.mp3",
+   "clip": "rushes/gta6-rue.mp4"
+  },
+  {
+   "kicker": "Réglage n°1 · Affichage",
+   "title": "Flou de\nmouvement : 0",
+   "accent_last": true,
+   "body": "Image plus nette",
+   "duration": 3.0,
+   "voice": "Un : dans Affichage, mets le flou de mouvement à zéro. L'image est plus nette !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071358_e3e7a2a1-8577-4300-a197-a55a6bd04096.mp3",
+   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg"
+  },
+  {
+   "kicker": "Réglage n°2 · Caméra",
+   "title": "Secousses\ncaméra : OFF",
+   "accent_last": true,
+   "body": "L'écran bouge beaucoup moins",
+   "duration": 3.0,
+   "voice": "Deux : dans Caméra, coupe les secousses. L'écran bouge beaucoup moins !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071358_3bcb3fe1-e30d-4185-a35c-47453b82c871.mp3",
+   "clip": "rushes/gta6-voiture.mp4"
+  },
+  {
+   "kicker": "Réglage n°3 · Commandes",
+   "title": "Mode\nClassique",
+   "accent_last": true,
+   "body": "Tu cours avec X, comme dans GTA 5",
+   "duration": 4.5,
+   "clip": "rushes/gta6-autoroute.mp4"
+  },
+  {
+   "kicker": "Envoie ça",
+   "title": "à ton pote\nqui joue à GTA 6",
+   "accent_last": true,
+   "body": "Et toi, tu changes quoi en 1er ?",
+   "duration": 3.0,
+   "voice": "Envoie ça à ton pote qui joue à GTA 6 ! Et toi, tu changes quoi en premier ?",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071410_9f53dbaf-13f7-4b39-b87b-d467122b59c9.mp3",
+   "clip": "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840"
+  }
+ ],
+ "cta": true,
+ "cta_voice": "Nexis Gaming, avenue du 30 juin, à Kolwezi !",
+ "cta_voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071410_7aab8f68-587d-4fd9-96d3-6180277c445c.mp3"
+}
