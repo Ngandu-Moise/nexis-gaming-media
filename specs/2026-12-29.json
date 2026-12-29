@@ -1,0 +1,56 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Doc Manette #2 · Surchauffe",
+   "title": "Ta PS5 chauffe\navec GTA 6 ?",
+   "accent_last": true,
+   "body": "Ou elle s'éteint toute seule ?",
+   "duration": 3.0,
+   "voice": "Ta PS5 chauffe, ou s'éteint en pleine partie de GTA 6 ? Écoute bien !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261229_071608_8fb20fb2-82ba-40c1-8a18-54786a4f1dab.mp3",
+   "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261229_071605_63834456-6696-43bd-9391-6dd5ecc71700.mp4"
+  },
+  {
+   "kicker": "En Pologne",
+   "title": "Atelier complet\njusqu'en mars",
+   "accent_last": true,
+   "body": "Surtout des vieilles PS5",
+   "duration": 3.0,
+   "voice": "En Pologne, un atelier de réparation est complet jusqu'en mars ! Surtout des vieilles PS5.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261229_071608_364fb496-d7d6-441c-9b17-4bc713c032e1.mp3",
+   "clip": "rushes/gta6-autoroute.mp4"
+  },
+  {
+   "kicker": "Geste n°1",
+   "title": "10 cm d'espace\ntout autour",
+   "accent_last": true,
+   "body": "Jamais dans un meuble fermé",
+   "duration": 3.0,
+   "voice": "Un : laisse dix centimètres d'espace tout autour. Jamais dans un meuble fermé !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261229_071610_2bb49497-a4e7-44f3-8754-3bab378f5c6b.mp3",
+   "clip": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$native$"
+  },
+  {
+   "kicker": "Geste n°2",
+   "title": "Grilles\nsans poussière",
+   "accent_last": true,
+   "body": "Câble débranché + petit aspirateur doux",
+   "duration": 3.0,
+   "voice": "Deux : débranche le câble, puis un petit aspirateur doux sur les grilles.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261229_071621_d1e67cd3-6cb3-4840-8279-1b629d94182b.mp3",
+   "clip": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-slim-edition-left-image-block-01-en-24jun24?$native$"
+  },
+  {
+   "kicker": "Toujours chaude ?",
+   "title": "Nettoyage\nchez Nexis",
+   "accent_last": true,
+   "body": "Envoie ça à ton pote qui joue à GTA 6 !",
+   "duration": 4.0,
+   "clip": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-slim-digital-edition-right-image-block-01-en-24jun24?$native$"
+  }
+ ],
+ "cta": true,
+ "cta_voice": "Nexis Gaming, avenue du 30 juin, à Kolwezi !",
+ "cta_voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071410_7aab8f68-587d-4fd9-96d3-6180277c445c.mp3"
+}

@@ -46,7 +46,8 @@ IMG_EXT = (".jpg", ".jpeg", ".png", ".webp")
 
 
 def is_image(src):
-    return src.lower().split("?")[0].endswith(IMG_EXT)
+    # "/is/image/" : serveur d'images Scene7 (ex. gmedia.playstation.com), URL sans extension
+    return src.lower().split("?")[0].endswith(IMG_EXT) or "/is/image/" in src.lower()
 
 
 def size(path):
@@ -87,7 +88,7 @@ def main(spec_path, out, stills=False):
     # source morte au rendu : la scène passe sur le fond animé au lieu de faire échouer tout le montage
     for i, sc in enumerate(scenes):
         if sc.get("clip", "").startswith("http"):
-            ext = os.path.splitext(sc["clip"].lower().split("?")[0])[1] if is_image(sc["clip"]) else ".mp4"
+            ext = (os.path.splitext(sc["clip"].lower().split("?")[0])[1] or ".jpg") if is_image(sc["clip"]) else ".mp4"
             try:
                 sc["clip"] = fetch(sc["clip"], os.path.join(tmp, f"pre{i}{ext}")) and os.path.join(tmp, f"pre{i}{ext}")
             except (SystemExit, Exception) as e:
