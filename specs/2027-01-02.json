@@ -1,0 +1,53 @@
+{
+ "engine": "motion",
+ "scenes": [
+  {
+   "kicker": "Vrai ou faux EA FC",
+   "title": "3 questions\nsur EA FC 27",
+   "accent_last": true,
+   "body": "Tu vas te tromper ?",
+   "voice": "Vrai ou faux, spécial EA FC ! Trois questions. Tu vas te tromper ?",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20270102_071316_95a066aa-94b2-47b2-bc61-01ede10cd011.mp3",
+   "clip": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/08f09643-0ce8-4a71-ac89-393bf3552b25.mp4"
+  },
+  {
+   "kicker": "Question 1",
+   "big": "VRAI",
+   "title": "EA FC 27\nsur PS4 ?",
+   "accent_last": true,
+   "body": "PS4 et PS5 · selon EA",
+   "voice": "Un : EA FC 27 marche sur PS4 ? Vrai ! Sur PS4 et PS5.",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20270102_071316_12741025-322b-4f03-8b9f-84fe1e1a1f59.mp3",
+   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2115/2999acaf5cfc912a063c6a853ffcb0dfe441e619268d588d.jpg"
+  },
+  {
+   "kicker": "Q2 · Messi sur la jaquette ?",
+   "title": "FAUX !\nC'est Mbappé",
+   "accent_last": true,
+   "body": "Jaquette Ultimate de FC 27",
+   "duration": 4.5,
+   "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20270102_071243_a8bdac2e-ef3f-480b-9c06-5ab055c6fd57.mp4"
+  },
+  {
+   "kicker": "Question 3",
+   "big": "?",
+   "title": "1er FIFA avant\nl'an 2000 ?",
+   "accent_last": true,
+   "body": "Réponds VRAI ou FAUX en commentaire",
+   "voice": "Trois : le tout premier FIFA est sorti avant l'an 2000. Vrai ou faux ? Réponds en commentaire !",
+   "voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20270102_071316_31864c5d-718f-4dc1-b21f-22823e24a161.mp3",
+   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2115/792ae55d8be81fb7420ccd3c81bdc0b8392035600c80d48c.jpg"
+  },
+  {
+   "kicker": "Partage",
+   "title": "Envoie ça à ton pote\nfort à EA FC",
+   "accent_last": true,
+   "body": "Il aurait trouvé les 3 ?",
+   "duration": 3.5,
+   "clip": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2115/2f96f019a9a612a34b24caabc2ce5c917bdafdad15b3165f.jpg"
+  }
+ ],
+ "cta": true,
+ "cta_voice": "Nexis Gaming, avenue du 30 juin, à Kolwezi !",
+ "cta_voice_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Jucqm73y8FCLAk5pi90Atx6ueJ/hf_20261227_071410_7aab8f68-587d-4fd9-96d3-6180277c445c.mp3"
+}
